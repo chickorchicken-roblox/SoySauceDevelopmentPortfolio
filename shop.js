@@ -4,7 +4,7 @@
   /* ------------------------------------------------------------------
      GUMROAD LINKS: paste your product links here once they're created.
      Leave a link empty ('') and its buy button explains how to order instead.
-     The promo video has no public link on purpose: you send the buyer a
+     Coaching has no public link on purpose: you send the buyer the
      private Gumroad link after you accept their application.
   ------------------------------------------------------------------- */
   var GUMROAD = {
@@ -59,28 +59,6 @@
   ['#est-models', '#est-tex'].forEach(function (s) { $(s).addEventListener('input', estModels); $(s).addEventListener('change', estModels); });
   estSfx(); estModels();
 
-  /* ---------- promo application: opens an email, nothing is stored here ---------- */
-  var form = $('.apply-form'), msg = $('.form-msg');
-  form.addEventListener('submit', function (ev) {
-    ev.preventDefault();
-    var bad = $$('[required]', form).filter(function (f) { return f.type === 'checkbox' ? !f.checked : !f.value.trim(); });
-    if (bad.length) { msg.textContent = 'Please fill in every required field and tick both boxes.'; bad[0].focus(); return; }
-    var linkField = form.elements.link;
-    if (!/^https?:\/\//i.test(linkField.value.trim())) { msg.textContent = 'The game link should start with https://'; linkField.focus(); return; }
-    var f = form.elements;
-    var body = [
-      'Promotional Video application', '',
-      'Name: ' + f.name.value.trim(),
-      'Contact: ' + f.contact.value.trim(),
-      'Game: ' + f.game.value.trim(),
-      'Link: ' + f.link.value.trim(), '',
-      'What to promote:', f.promote.value.trim(), '',
-      'Anything else:', f.extra.value.trim() || '(nothing)', '',
-      'Confirmed: 18+ or has parent/guardian permission; has read the Terms and Privacy Policy.'
-    ].join('\n');
-    location.href = 'mailto:' + EMAIL + '?subject=' + encodeURIComponent('Promo application: ' + f.game.value.trim()) + '&body=' + encodeURIComponent(body);
-    msg.textContent = 'Your email app should open with everything filled in. Just press send.';
-  });
 
   /* ---------- Discord: copy the username ---------- */
   var copied = $('.copied');

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Shop &amp; Prices | SoySauceDevelopment</title>
-  <meta name="description" content="Order an honest game review video, apply for a promotional video, or commission Roblox maps, UI, SFX and models from SoySauceDevelopment.">
+  <meta name="description" content="Order an honest game review video, apply for 1-on-1 game coaching, or commission Roblox maps, UI, SFX and models from SoySauceDevelopment.">
   <meta name="theme-color" content="#140c08">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍶</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -21,7 +21,7 @@
       <b>soysauce<span>.dev</span></b>
     </a>
     <nav>
-      <a href="#reviews" class="nav-feature"><i aria-hidden="true"></i>Reviews &amp; Promos</a>
+      <a href="#reviews" class="nav-feature"><i aria-hidden="true"></i>Reviews &amp; Coaching</a>
       <a href="index.html#work">Portfolio</a>
       <a href="#commissions">Commissions</a>
       <a href="#how">How it works</a>
@@ -33,9 +33,9 @@
     <section class="sub-hero">
       <div class="wrap">
         <h1 class="sub-title">Order up.</h1>
-        <p class="lead">Honest reviews, promo videos and hand-made commissions for Roblox games.</p>
+        <p class="lead">Honest review videos, 1-on-1 coaching and hand-made commissions for Roblox games.</p>
         <div class="cta">
-          <a class="btn red" href="#reviews">Reviews &amp; promos</a>
+          <a class="btn red" href="#reviews">Reviews &amp; coaching</a>
           <a class="btn ghost" href="#commissions">Commission prices</a>
         </div>
       </div>
@@ -45,15 +45,15 @@
     <section id="reviews" class="offers">
       <div class="wrap">
         <header class="sec-head">
-          <h2>Reviews &amp; promos</h2>
-          <p class="lead">Two ways to get your game seen: an honest critique, or a promo made to show it off.</p>
+          <h2>Reviews &amp; coaching</h2>
+          <p class="lead">Two ways to level up your game: an honest review video, or an hour of coaching.</p>
         </header>
 
         <div class="offer-grid">
           <article class="offer">
             <div class="offer-top">
               <p class="mono label">video post</p>
-              <h3>Honest Game Review</h3>
+              <h3>Honest Game Review Video</h3>
               <p class="price"><s class="was">$15</s><b>$6.99</b><span class="sale-tag">sale</span><span>one video</span></p>
             </div>
             <p>I play your game and post an honest review video.</p>
@@ -72,35 +72,33 @@
           <article class="offer">
             <div class="offer-top">
               <p class="mono label">apply first</p>
-              <h3>Promotional Video</h3>
-              <p class="price"><b>$30</b><span>30–60 seconds</span></p>
+              <h3>1-on-1 Game Coaching</h3>
+              <p class="price"><b>$35</b><span>one hour</span></p>
             </div>
-            <p>A 30–60 second video showing off your game. Apply first.</p>
+            <p>An hour live on Discord, just you and me, working through your game.</p>
             <ul class="checks">
-              <li>Covers the details you choose to highlight</li>
-              <li>Clearly labelled as an ad / sponsored</li>
+              <li>UI, shops and monetization, maps, SFX or getting seen</li>
+              <li>You leave with a clear plan to act on</li>
               <li>Applying is free. You only pay if I accept.</li>
             </ul>
-            <a class="btn ghost" href="#apply">Apply for a promo</a>
+            <a class="btn ghost" href="#apply">Apply for coaching</a>
           </article>
         </div>
 
-        <!-- promo application -->
+        <!-- coaching application -->
         <div id="apply" class="apply">
           <div class="apply-head">
-            <p class="mono label">promo application</p>
+            <p class="mono label">coaching application</p>
             <h3>Tell me about your game</h3>
-            <p>This opens an email to me with your answers filled in. Nothing is saved on this site.</p>
+            <p>This opens an email to me with your answers filled in. Nothing is saved on this site. If it's a fit, I'll reply with times and a payment link.</p>
           </div>
-          <form class="apply-form" novalidate>
-            <label>Your name or username<input name="name" required maxlength="80" autocomplete="nickname"></label>
-            <label>Contact (email or Discord)<input name="contact" required maxlength="120"></label>
-            <label>Game name<input name="game" required maxlength="120"></label>
-            <label>Game link<input name="link" type="url" required maxlength="300" placeholder="https://www.roblox.com/games/…"></label>
-            <label class="wide">What do you want the video to promote?<textarea name="promote" required maxlength="1500" rows="4" placeholder="New update, a feature, an event, the whole game…"></textarea></label>
-            <label class="wide">Anything else? (deadline, style, must-show moments)<textarea name="extra" maxlength="1000" rows="3"></textarea></label>
-            <label class="agree wide"><input type="checkbox" name="age" required> <span>I'm 18 or older, or I have a parent or guardian's permission.</span></label>
-            <label class="agree wide"><input type="checkbox" name="terms" required> <span>I've read the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</span></label>
+          <form class="apply-form" data-mailto="contact@soysaucedev.com" data-subject="Coaching application" novalidate>
+            <label>Your name or username<input name="Name" required maxlength="80" autocomplete="nickname"></label>
+            <label>Discord or email<input name="Contact" required maxlength="120"></label>
+            <label class="wide">Game link <small>(optional)</small><input name="Game link" type="url" maxlength="300" placeholder="https://www.roblox.com/games/…"></label>
+            <label class="wide">What do you want help with?<textarea name="Wants help with" required maxlength="1500" rows="4" placeholder="My shop isn't selling, my map feels empty, nobody's finding my game…"></textarea></label>
+            <label class="agree wide"><input type="checkbox" data-check="18+ or has a parent or guardian's permission" required> <span>I'm 18 or older, or I have a parent or guardian's permission.</span></label>
+            <label class="agree wide"><input type="checkbox" data-check="Has read the Terms and Privacy Policy" required> <span>I've read the <a href="terms.html">Terms</a> and <a href="privacy.html">Privacy Policy</a>.</span></label>
             <button class="btn red" type="submit">Send application</button>
             <p class="form-msg mono" role="status" aria-live="polite"></p>
           </form>
@@ -221,6 +219,7 @@
   </footer>
 
   <script src="shop.js"></script>
+  <script src="apply.js"></script>
   <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8331ee3231b4baa9c5881397165729d"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
